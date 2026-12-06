@@ -1,4 +1,4 @@
-# Madplan — indeværende uge
+# Madplan 06/12–12/12
 
 ## Indkøbsliste (2 personer)
 
