@@ -21,6 +21,7 @@ Samlet og dedupliceret på tværs af ugens retter. Mængder følger opskrifterne
 - [x] 🏷 **Spisemodne avocadoer (365) — kun til Caro** (Benji spiser ikke avocado, 6/12; guacamole til lørdagens pulled pork) — 3 stk · lør · **20 kr.**
 - [x] Citroner (saft + skal, til citrontærten) — 4–5 stk · tærte 🍋 · ca. 15 kr.
 #### Ost
+- [ ] Revet mozzarella (til mandagens pizza — manglede på listen, Benji 6/12) — 125–150 g · man · ca. 20 kr.
 - [x] Parmesan (naturligt laktosefattig) — 100 g · man, tor · ca. 25 kr.
 #### Tørvarer &amp; konserves
 
