@@ -1,61 +1,72 @@
-# Madplan 06/12–12/12
+# Madplan 13/12–19/12
 
 ## Indkøbsliste (2 personer)
 
-Samlet og dedupliceret på tværs af ugens retter. Mængder følger opskrifternes portioner: **4 portioner pr. ret som hovedregel** (2 til aftensmad + 2 rester/fryser — Benji, 6/12 2026), enkeltdagsretter (pizza, burger, smash tacos, sandwich, bao, nachos) kun 2 portioner. **Format: markdown-checkbokser** (`- [ ]` — klikbare i appen og vedvarende, da tilstanden gemmes i teksten; Multica-feature multica-ai/multica#3593, Benji 6/12) — grupperet efter afdeling i butikkens rækkefølge (frugt & grønt → ost → tørvarer → kød → mejeri & æg → bageri; Benji 6/12), én linje pr. vare med mængde · dage · pris. 🏷 + **fed** = reelle tilbudspriser med butik; øvrige priser er estimerede ca.-priser (DKK). Listen afsluttes med et samlet ca.-beløb.
+Samlet og dedupliceret på tværs af ugens retter. Mængder følger opskrifternes portioner: 4 portioner pr. ret som hovedregel (2 til aftensmad + 2 rester/fryser), enkeltdagsretter (smash burger, bao) kun 2 portioner. **Format: markdown-checkbokser** (`- [ ]` — klikbare og vedvarende i appen) — grupperet efter afdeling i butikkens rækkefølge (frugt & grønt → ost → tørvarer → kød → mejeri & æg → bageri → frost), én linje pr. vare: **Vare** — mængde · dage · pris. 🏷 + **fed** = reelle scannede tilbudspriser med butik; øvrige priser er ca.-estimater (±15–20 %). Krydderier antages altid i huset.
 
 ### Kvickly Vestbyen (+ 365 — samme stop)
 
-#### Frugt &amp; grønt
+#### Frugt & grønt
 
-- [x] 🏷 **Gulerødder, øko fra Lammefjorden (Kvickly)** — 800 g · lør · **16 kr.**
-- [x] 🏷 **Blommetomater i spand (Kvickly)** — 500 g · tor, lør · **24 kr.**
-- [x] Squash — 3 stk · søn, tor · ca. 30 kr.
-- [x] Rucola — 1 pose · man · ca. 15 kr.
-- [x] Grønne bønner (friske el. frostpose) — 250 g · søn · ca. 20 kr.
-- [x] Rød peberfrugt — 2 stk · søn, lør · ca. 30 kr.
-- [x] 🏷 **Spidskål (Kvickly)** — 1 stk · lør · **13 kr.**
-- [x] Frisk basilikum (til mørbrad à la thai + torsdagens pasta) — 1 bundt · søn, tor · ca. 15 kr.
-- [x] Hvidløg — 2 frugter · flere dage · ca. 10 kr.
-- [x] Lime (mørbrad à la thai i aften + pulled pork-servering) — 2–3 stk · søn, lør · ca. 15 kr.
-- [x] 🏷 **Spisemodne avocadoer (365) — kun til Caro** (Benji spiser ikke avocado, 6/12; guacamole til lørdagens pulled pork) — 3 stk · lør · **20 kr.**
-- [x] Citroner (saft + skal, til citrontærten) — 4–5 stk · tærte 🍋 · ca. 15 kr.
+- [ ] 🏷 **Gulerødder, Lammefjordspakkeriet (365)** — 700 g · tir, fre · **8 kr.**
+- [ ] Bønnespirer — 200 g · tir · ca. 15 kr.
+- [ ] Forårsløg — 1 bundt · tir, fre · ca. 15 kr.
+- [ ] 🏷 **Icebergsalat (365)** — 1 stk (til burgeren; kan også toppes i bao) · tor · **11 kr.**
+- [ ] Agurk — 1 stk · tor, fre · ca. 10 kr.
+- [ ] Rødløg — 2 stk (hurtigsyltede til burgerne) · tor · ca. 10 kr.
+- [ ] Løg — 1 kg (butter chicken + lasagne) · søn, lør · ca. 15 kr.
+- [ ] Hvidløg — 2 frugter · flere dage · ca. 10 kr.
+- [ ] Ingefær — 1 lille knold · søn, lør · ca. 10 kr.
+- [ ] Rød chili — 2 stk · tir, fre · ca. 10 kr.
+- [ ] Lime — 2–3 stk · tir, fre · ca. 15 kr.
+- [ ] Frisk koriander — 1 bundt · søn, tir, fre · ca. 15 kr.
+- [ ] 🏷 **Brune champignoner (Kvickly)** — 250 g (til lasagnens kødsovs) · lør · **15 kr.**
+- [ ] Grønne bønner (friske el. frost) — 300 g (grønt-boost til søndag/mandag) · søn, man · ca. 15 kr.
+
 #### Ost
-- [ ] Revet mozzarella (til mandagens pizza — manglede på listen, Benji 6/12) — 125–150 g · man · ca. 20 kr.
-- [x] Parmesan (naturligt laktosefattig) — 100 g · man, tor · ca. 25 kr.
-#### Tørvarer &amp; konserves
 
-- [x] Kokosmælk — 1–2 × 400 ml (tjek om der er en dåse hjemme fra uge 49) · søn · ca. 20–40 kr.
-- [x] Ris (basmati el. jasmin) — 1 pk (1 kg) · søn, tir/ons (rester) · ca. 25 kr.
-- [x] Pasta (penne el. spaghetti) — 500 g · tor · ca. 18 kr.
-- [x] Brun farin — 1 pk (500 g) · flere dage (mørbrad, pulled pork, saucer) · ca. 15 kr.
-- [x] 🏷 **Mutti tomater (Kvickly)** — 1 dåse (400 g) · man · **12 kr.**
-- [x] Pesto — 1 lille glas · tor · ca. 25 kr.
-- [x] Flormelis — 300 g (100 g mørdej + 200 g marengs) · tærte 🍋 · ca. 25 kr.
-- [x] Vaniljestang (bruger ½ — gem resten) — 1 stk · tærte 🍋 · ca. 20 kr.
-- [x] 🏷 **Coca-Cola, ikke light (Kvickly)** — 1,25–1,5 l · lør · **10 kr.** + pant
+- [ ] 🏓 **Coop Grana Padano (365)** — 1 stk (lasagnens "parmesan" — naturligt laktosefattig) · lør · **25 kr.**
+- [ ] 🏓 **Revet ost/topping (Kvickly)** — 175–200 g (lasagne) · lør · **13 kr.**
+- [ ] Cheddar i skiver — 1 pakke (4+ skiver til burgerne) · tor · ca. 25 kr.
+
+#### Tørvarer & konserves
+
+- [ ] Tomatpassata — 2 × 400 g (butter chicken) · søn · ca. 25 kr.
+- [ ] 🏓 **Mutti hakkede tomater (365)** — 4 × 400 g (lasagne-kødsovs) · lør · **40 kr.**
+- [ ] Risnudler (flade) — 300 g (pad thai) · tir · ca. 22 kr.
+- [ ] Lasagneplader — 1 pakke (9–12 plader) · lør · ca. 22 kr.
+- [ ] Hoisinsauce — 1 flaske (bao; tjek om der er hjemme) · fre · ca. 25 kr.
+- [ ] Syltede agurker — 1 glas (burger; tjek om der er hjemme) · tor · ca. 20 kr.
+- [ ] 🏓 **Coop tortillas (365)** — 1 pk (til pulled porken — tjek om der allerede er hjemme) · ons/lør · **10 kr.**
+
 #### Kød
 
-- [x] 🏷 **Rose kyllingebrystfilet (Kvickly)** — 1000–2000 g (250 g torsdag + 800 g til uge 51; resten fryses) · **69 kr.**
-- [x] 🏷 **Coop bacon (Kvickly)** — 100–150 g · tor · **12 kr.**
-- [x] Parmaskinke (prosciutto crudo) — 100–150 g · man · ca. 30 kr.
-#### Mejeri &amp; æg
+- [ ] 🏓 **Rose kyllingebrystfilet (Kvickly)** — 1000–2000 g (500 g tir + 250 g fre; resten fryses) · **75 kr.**
+- [ ] 🏓 **Coop hakket oksekød 8–12 % (Kvickly)** — 1000 g (400 g burger tor + 500 g lasagne lør — frys halvdelen til lørdag) · **99 kr.**
 
-- [x] 🏷 **Arla laktosefri piskefløde (Kvickly)** — 250 ml (torsdag bruger 100 ml) · **14 kr.**
-- [x] 🏷 **Arla laktosefri fraiche (Kvickly)** — 200 g · lør · **14 kr.**
-- [x] 🏷 **Änglamark øko æg (Kvickly)** — 10 stk (bruger ca. 8: forkost + tærten) · lør, tærte 🍋 · **28 kr.**
-- [x] Pasteuriserede æggehvider (el. 3–4 friske hvider) — 1 dl · tærte 🍋 · ca. 20 kr.
-- [x] Smør (lactosefri) — 200 g, kun hvis der ikke er hjemme · tærte 🍋 · ca. 18 kr.
+#### Mejeri & æg
+
+- [ ] Yoghurt naturel, lactosefri (fx Arla Lactosefri) — 350–500 g (marinade) · søn · ca. 20 kr. _(el. 🏓 Thise øko skyr/yoghurt 400 g (365) 15 kr.)_
+- [ ] 🏓 **Arla laktosefri piskefløde (365)** — 250 ml (200 ml butter chicken + 1 dl lasagne) · søn, lør · **14 kr.**
+- [ ] 🏓 **Arla laktosefri mælk (365)** — 1 l (bechamel) · lør · **15 kr.**
+- [ ] 🏓 **Skrabeæg (Kvickly/365)** — 10 stk (4 tir + forkost lørdag) · tir, lør · **25 kr.**
+- [ ] 🏓 **Arla laktosefri smør (Kvickly)** — 250 g (butter chicken + bechamel + ristet brød — tjek om der er hjemme fra citrontærten) · flere dage · **29 kr.**
+- [ ] 🏓 **K-Salat mayonnaise (Kvickly)** — 375 g (burger + chilimayo til bao; tjek hjemme) · tor, fre · **12 kr.**
+
 #### Bageri
-- [x] Ferske pizzabunde — 2 stk · man · ca. 25 kr.
 
-**Samlet ca.-beløb: ca. 650 kr.** (+ pant til colaen, + ca. 20 kr. hvis smørret til tærten skal købes; ca. 625 kr. hvis kokosmælken er hjemme) — estimater ±15–20 %, 🏷-linjerne er reelle tilbudspriser. Nakkefilet og mørbrad kommer fra fryseren 🧊 og koster intet denne uge.
+- [ ] Brioche burgerboller — 4 stk · tor · ca. 25 kr.
+- [ ] 🏓 **Det Gode brød (Schulstad, Kvickly)** — 1 pk (lørdagens ristede brød; tjek hjemme) · lør · **9 kr.**
 
-*Listen er rettet til den nye plan, da I ikke havde handlet endnu (6/12):* varer til de flyttede retter (oksefars, burgerboller, cheddar, hjertesalat, agurk, risnudler, bønnespirer, forårsløg, chili, hoisin, bao-boller) er **taget af** — de købes til næste uge i stedet, ligesom butter chicken-varerne (passata, skyr/yoghurt, ekstra fløde). **Mørbrad à la thai i aften** har tilføjet kokosmælk, basilikum og lidt ekstra squash/peber, og **citrontærte-varerne** er tilføjet til lørdag.
+#### Frost
+
+- [ ] Bao boller — 6–8 stk (asiatisk frost-hylde) · fre · ca. 40 kr.
+
+**Samlet ca.-beløb: ca. 765 kr.** (estimater ±15–20 %; 🏓-linjerne er reelle tilbudspriser. Kyllingen til butter chicken kommer fra fryseren 🧊 og koster intet denne uge.)
 
 ### Evt. ekstra stop — kun ved stærke tilbud
 
-- Ingen denne uge: Kvickly + 365 dækker hele listen. De tætteste kandidater var MENY (tortillas 10 kr., øko hakkede tomater 8 kr.) og føtex (revet cheddar 12 kr.) — ingen rammer en hovedingrediens stort nok til at berettige et ekstra stop.
+- **Ingen denne uge:** Kvickly + 365 dækker hele listen. REMA/MENY-katalogerne (uge 51) er scannet, men intet rammer 20-kr-reglen for et mandagstop-up: de bedste kandidater var REMA hakket gris/kalv (20 kr./400 g — men burgerne skal være okse, og Kvicklys oksefars er 99 kr./kg), REMA kyllingebryst (29 kr.) og MENY Nordthy briocheboller (16 kr. — under grænsen). Netto var heller ikke bedre pr. kg end Kvickly-tilbuddene.
 
 ---
 _Opdateret automatisk hver lørdag kl. 03 af madplan-systemet._
