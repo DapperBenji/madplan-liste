@@ -4,7 +4,7 @@ Søn 13/12: Butter chicken m. ris og stegte grønne bønner 🧊
 Man 14/12: Rester: butter chicken + ris og grønne bønner — badminton-dag 🏸
 Tir 15/12: Pad thai m. kylling
 Ons 16/12: Rester: pad thai m. frisk topping af forårsløg, peanuts og lime — fodbold-dag ⚽
-Tor 17/12: Spiser ude
+Tor 17/12: Spiser ude — Bone's (17:30–19:30)
 Fre 18/12: Bao boller m. sticky kylling og hoisin 🆕
 
 
