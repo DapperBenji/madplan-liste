@@ -23,41 +23,41 @@ Samlet og dedupliceret på tværs af ugens retter. Mængder følger opskrifterne
 
 #### Ost
 
-- [ ] 🏓 **Coop Grana Padano (365)** — 1 stk (lasagnens "parmesan" — naturligt laktosefattig) · lør · **25 kr.**
-- [ ] 🏓 **Revet ost/topping (Kvickly)** — 175–200 g (lasagne) · lør · **13 kr.**
+- [ ] 🏷 **Coop Grana Padano (365)** — 1 stk (lasagnens "parmesan" — naturligt laktosefattig) · lør · **25 kr.**
+- [ ] 🏷 **Revet ost/topping (Kvickly)** — 175–200 g (lasagne) · lør · **13 kr.**
 
 #### Tørvarer & konserves
 
 - [ ] Tomatpassata — 2 × 400 g (butter chicken) · søn · ca. 25 kr.
-- [ ] 🏓 **Mutti hakkede tomater (365)** — 4 × 400 g (lasagne-kødsovs) · lør · **40 kr.**
+- [ ] 🏷 **Mutti hakkede tomater (365)** — 4 × 400 g (lasagne-kødsovs) · lør · **40 kr.**
 - [ ] Risnudler (flade) — 300 g (pad thai) · tir · ca. 22 kr.
 - [ ] Lasagneplader — 1 pakke (9–12 plader) · lør · ca. 22 kr.
 - [ ] Hoisinsauce — 1 flaske (bao; tjek om der er hjemme) · fre · ca. 25 kr.
-- [ ] 🏓 **Coop tortillas (365)** — 1 pk (til pulled porken — tjek om der allerede er hjemme) · ons/lør · **10 kr.**
+- [ ] 🏷 **Coop tortillas (365)** — 1 pk (til pulled porken — tjek om der allerede er hjemme) · ons/lør · **10 kr.**
 
 #### Kød
 
-- [ ] 🏓 **Rose kyllingebrystfilet (Kvickly)** — 1000–2000 g (500 g tir + 250 g fre; resten fryses) · **75 kr.**
-- [ ] 🏓 **Coop hakket oksekød 8–12 % (Kvickly)** — 1000 g (500 g lasagne lør + 500 g fryses til uge 52-burgers) · **99 kr.**
+- [ ] 🏷 **Rose kyllingebrystfilet (Kvickly)** — 1000–2000 g (500 g tir + 250 g fre; resten fryses) · **75 kr.**
+- [ ] 🏷 **Coop hakket oksekød 8–12 % (Kvickly)** — 1000 g (500 g lasagne lør + 500 g fryses til uge 52-burgers) · **99 kr.**
 
 #### Mejeri & æg
 
-- [ ] Yoghurt naturel, lactosefri (fx Arla Lactosefri) — 350–500 g (marinade) · søn · ca. 20 kr. _(el. 🏓 Thise øko skyr/yoghurt 400 g (365) 15 kr.)_
-- [ ] 🏓 **Arla laktosefri piskefløde (365)** — 250 ml (200 ml butter chicken + 1 dl lasagne) · søn, lør · **14 kr.**
-- [ ] 🏓 **Arla laktosefri mælk (365)** — 1 l (bechamel) · lør · **15 kr.**
-- [ ] 🏓 **Skrabeæg (Kvickly/365)** — 10 stk (4 tir + forkost lørdag) · tir, lør · **25 kr.**
-- [ ] 🏓 **Arla laktosefri smør (Kvickly)** — 250 g (butter chicken + bechamel + ristet brød — tjek om der er hjemme fra citrontærten) · flere dage · **29 kr.**
-- [ ] 🏓 **K-Salat mayonnaise (Kvickly)** — 375 g (burger + chilimayo til bao; tjek hjemme) · tor, fre · **12 kr.**
+- [ ] Yoghurt naturel, lactosefri (fx Arla Lactosefri) — 350–500 g (marinade) · søn · ca. 20 kr. _(el. 🏷 Thise øko skyr/yoghurt 400 g (365) 15 kr.)_
+- [ ] 🏷 **Arla laktosefri piskefløde (365)** — 250 ml (200 ml butter chicken + 1 dl lasagne) · søn, lør · **14 kr.**
+- [ ] 🏷 **Arla laktosefri mælk (365)** — 1 l (bechamel) · lør · **15 kr.**
+- [ ] 🏷 **Skrabeæg (Kvickly/365)** — 10 stk (4 tir + forkost lørdag) · tir, lør · **25 kr.**
+- [ ] 🏷 **Arla laktosefri smør (Kvickly)** — 250 g (butter chicken + bechamel + ristet brød — tjek om der er hjemme fra citrontærten) · flere dage · **29 kr.**
+- [ ] 🏷 **K-Salat mayonnaise (Kvickly)** — 375 g (burger + chilimayo til bao; tjek hjemme) · tor, fre · **12 kr.**
 
 #### Bageri
 
-- [ ] 🏓 **Det Gode brød (Schulstad, Kvickly)** — 1 pk (lørdagens ristede brød; tjek hjemme) · lør · **9 kr.**
+- [ ] 🏷 **Det Gode brød (Schulstad, Kvickly)** — 1 pk (lørdagens ristede brød; tjek hjemme) · lør · **9 kr.**
 
 #### Frost
 
 - [ ] Bao boller — 6–8 stk (asiatisk frost-hylde) · fre · ca. 40 kr.
 
-**Samlet ca.-beløb: ca. 674 kr.** (torsdagens burger-varer udgået — Bone's-aftale; oksefars-pakken beholdes som tilbud, halvdelen til uge 52) (estimater ±15–20 %; 🏓-linjerne er reelle tilbudspriser. Kyllingen til butter chicken kommer fra fryseren 🧊 og koster intet denne uge.)
+**Samlet ca.-beløb: ca. 674 kr.** (torsdagens burger-varer udgået — Bone's-aftale; oksefars-pakken beholdes som tilbud, halvdelen til uge 52) (estimater ±15–20 %; 🏷-linjerne er reelle tilbudspriser. Kyllingen til butter chicken kommer fra fryseren 🧊 og koster intet denne uge.)
 
 ### Evt. ekstra stop — kun ved stærke tilbud
 
