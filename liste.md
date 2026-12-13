@@ -8,6 +8,8 @@ Tor 17/12: Spiser ude — Bone's (17:30–19:30)
 Fre 18/12: Spiser ude — Bogø (aftenen skal bruges på at pynte op til fødselsdagsfesten 🎉) · bao-bollerne → søndag 20/12 (uge 52)
 Lør 19/12: 🎂 Benjis fødselsdag — buffet
 
+🏷 **Basisvarer-tjek** (købes ikke — tjek at der er hjemme): ris, fiskesovs, østerssovs, soya, sriracha, brun farin, tamarind el. limesaft, peanuts, garam masala, karry, spidskommen, paprika, gurkemeje, salt & peber, smør (tjek)
+
 
 KVICKLY VESTBYEN (+ 365 — SAMME STOP)
 
