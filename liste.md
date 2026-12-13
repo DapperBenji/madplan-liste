@@ -1,10 +1,10 @@
 # 🛒 Madplan 13/12–19/12
 
-Søn 13/12: Butter chicken m. ris og stegte grønne bønner — kyllingen (800 g) ligger allerede i fryseren 🧊
-Man 14/12: Rester: butter chicken (fra søndag) + ris og grønne bønner — badminton-dag 🏸
+Søn 13/12: Butter chicken m. ris og stegte grønne bønner 🧊
+Man 14/12: Rester: butter chicken + ris og grønne bønner — badminton-dag 🏸
 Tir 15/12: Pad thai m. kylling
-Ons 16/12: Rester: pad thai (fra tirsdagens 4-portioners batch) m. frisk topping af forårsløg, peanuts og lime — fodbold-dag ⚽
-Tor 17/12: Spiser ude — Bone's (17:30–19:30). Smash burger udskydes til uge 52
+Ons 16/12: Rester: pad thai m. frisk topping af forårsløg, peanuts og lime — fodbold-dag ⚽
+Tor 17/12: Spiser ude
 Fre 18/12: Bao boller m. sticky kylling og hoisin 🆕
 
 
