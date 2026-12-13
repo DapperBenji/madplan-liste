@@ -11,9 +11,7 @@ Samlet og dedupliceret på tværs af ugens retter. Mængder følger opskrifterne
 - [ ] 🏷 **Gulerødder, Lammefjordspakkeriet (365)** — 700 g · tir, fre · **8 kr.**
 - [ ] Bønnespirer — 200 g · tir · ca. 15 kr.
 - [ ] Forårsløg — 1 bundt · tir, fre · ca. 15 kr.
-- [ ] 🏷 **Icebergsalat (365)** — 1 stk (til burgeren; kan også toppes i bao) · tor · **11 kr.**
-- [ ] Agurk — 1 stk · tor, fre · ca. 10 kr.
-- [ ] Rødløg — 2 stk (hurtigsyltede til burgerne) · tor · ca. 10 kr.
+- [ ] Agurk — 1 stk · fre · ca. 10 kr.
 - [ ] Løg — 1 kg (butter chicken + lasagne) · søn, lør · ca. 15 kr.
 - [ ] Hvidløg — 2 frugter · flere dage · ca. 10 kr.
 - [ ] Ingefær — 1 lille knold · søn, lør · ca. 10 kr.
@@ -27,7 +25,6 @@ Samlet og dedupliceret på tværs af ugens retter. Mængder følger opskrifterne
 
 - [ ] 🏓 **Coop Grana Padano (365)** — 1 stk (lasagnens "parmesan" — naturligt laktosefattig) · lør · **25 kr.**
 - [ ] 🏓 **Revet ost/topping (Kvickly)** — 175–200 g (lasagne) · lør · **13 kr.**
-- [ ] Cheddar i skiver — 1 pakke (4+ skiver til burgerne) · tor · ca. 25 kr.
 
 #### Tørvarer & konserves
 
@@ -36,13 +33,12 @@ Samlet og dedupliceret på tværs af ugens retter. Mængder følger opskrifterne
 - [ ] Risnudler (flade) — 300 g (pad thai) · tir · ca. 22 kr.
 - [ ] Lasagneplader — 1 pakke (9–12 plader) · lør · ca. 22 kr.
 - [ ] Hoisinsauce — 1 flaske (bao; tjek om der er hjemme) · fre · ca. 25 kr.
-- [ ] Syltede agurker — 1 glas (burger; tjek om der er hjemme) · tor · ca. 20 kr.
 - [ ] 🏓 **Coop tortillas (365)** — 1 pk (til pulled porken — tjek om der allerede er hjemme) · ons/lør · **10 kr.**
 
 #### Kød
 
 - [ ] 🏓 **Rose kyllingebrystfilet (Kvickly)** — 1000–2000 g (500 g tir + 250 g fre; resten fryses) · **75 kr.**
-- [ ] 🏓 **Coop hakket oksekød 8–12 % (Kvickly)** — 1000 g (400 g burger tor + 500 g lasagne lør — frys halvdelen til lørdag) · **99 kr.**
+- [ ] 🏓 **Coop hakket oksekød 8–12 % (Kvickly)** — 1000 g (500 g lasagne lør + 500 g fryses til uge 52-burgers) · **99 kr.**
 
 #### Mejeri & æg
 
@@ -55,14 +51,13 @@ Samlet og dedupliceret på tværs af ugens retter. Mængder følger opskrifterne
 
 #### Bageri
 
-- [ ] Brioche burgerboller — 4 stk · tor · ca. 25 kr.
 - [ ] 🏓 **Det Gode brød (Schulstad, Kvickly)** — 1 pk (lørdagens ristede brød; tjek hjemme) · lør · **9 kr.**
 
 #### Frost
 
 - [ ] Bao boller — 6–8 stk (asiatisk frost-hylde) · fre · ca. 40 kr.
 
-**Samlet ca.-beløb: ca. 765 kr.** (estimater ±15–20 %; 🏓-linjerne er reelle tilbudspriser. Kyllingen til butter chicken kommer fra fryseren 🧊 og koster intet denne uge.)
+**Samlet ca.-beløb: ca. 674 kr.** (torsdagens burger-varer udgået — Bone's-aftale; oksefars-pakken beholdes som tilbud, halvdelen til uge 52) (estimater ±15–20 %; 🏓-linjerne er reelle tilbudspriser. Kyllingen til butter chicken kommer fra fryseren 🧊 og koster intet denne uge.)
 
 ### Evt. ekstra stop — kun ved stærke tilbud
 
