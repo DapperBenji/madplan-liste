@@ -5,7 +5,7 @@ Man 14/12: Butter chicken m. ris og grønne bønner 🧊 — marinér gerne kyll
 Tir 15/12: Pad thai m. kylling
 Ons 16/12: Rester: pad thai m. frisk topping af forårsløg, peanuts og lime ⚽
 Tor 17/12: Spiser ude — Bone's (17:30–19:30)
-Fre 18/12: Spiser ude — Bogø (aftenen skal bruges på at pynte op til fødselsdagsfesten 🎉) · bao-bollerne → søndag 20/12 (uge 52)
+Fre 18/12: Spiser ude — Bogø (aftenen skal bruges på at pynte op til fødselsdagsfesten 🎉)
 Lør 19/12: 🎂 Benjis fødselsdag — buffet
 
 🏷 **Basisvarer-tjek** (købes ikke — tjek at der er hjemme): ris, fiskesovs, østerssovs, soya, sriracha, brun farin, tamarind el. limesaft, peanuts, garam masala, karry, spidskommen, paprika, gurkemeje, salt & peber, smør (tjek)
