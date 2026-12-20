@@ -8,7 +8,7 @@ Tor 24/12: 🎄 Juleaften — I spiser ude hver for sig
 Fre 25/12: Butter chicken fra fryseren 🧊 m. ris og stegte grønne bønner
 Lør 26/12: Lasagne på pasta-kødsovs 🆕 🧊
 
-🏷 **Basisvarer-tjek** (købes ikke — tjek at der er hjemme): ris, soya, sriracha, msg, garam masala, karry, spidskommen, muskat, tørret basilikum & oregano, mel, salt & peber, olivenolie, hønsebouillonterninger, havregryn, parmesan.
+🏷 **Basisvarer-tjek** (købes ikke — tjek at der er hjemme): ris, soya, sriracha, msg, garam masala, karry, spidskommen, muskat, tørret basilikum & oregano, mel, salt & peber, olivenolie, hønsebouillonterninger, havregryn, parmesan
 
 
 KVICKLY VESTBYEN (+ 365 — SAMME STOP)
@@ -42,7 +42,6 @@ MEJERI & ÆG
 🏷 Arla24 sødmælk — 1 l (6 dl til bechamelen) · lør · 8,95 kr. _(lactosefri alternativ: Arla laktosefri letmælk, ca. 12 kr.)_
 
 BAGERI
-
 
 FROST
 Grønne bønner — 1 pose (600–700 g, grønt-boost til tir/ons/fre) · tir, ons, fre · ca. 20 kr.
