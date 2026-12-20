@@ -34,6 +34,8 @@ Hoisinsauce — 1 flaske · lør · ca. 25 kr.
 🏷 Graasten mayonnaise (365, til 24/12) — 1 glas 375 g · fre, lør · 10 kr.
 Hønsebouillonterninger — 1 æske (6+ stk skal bruges) · tir · ca. 25 kr. — tjek om der er hjemme
 Havregryn — 2 dl skal bruges · tir · ca. 10 kr. — tjek om der er hjemme
+Vaniljesukker — 1 pose · lør · ca. 10 kr. — tjek om der er hjemme
+Bagepulver — 1 lille · lør · ca. 10 kr. — tjek om der er hjemme
 
 KØD
 🏷 Rose kyllingebrystfilet (Kvickly/365, til 24/12) — 1000–2000 g (250 g bao, 2 fileter sandwich, resten → fryseren 🧊) · fre, lør · 75 kr.
@@ -44,18 +46,18 @@ MEJERI & ÆG
 🏷 Arla24 sødmælk — 1 l (5 dl til vaflerne) · lør · 8,95 kr. _(lactosefri alternativ: Arla laktosefri letmælk, ca. 12 kr.)_
 
 BAGERI
-Gær, fersk — 50 g · lør · ca. 5 kr.
 
 FROST
+Rundstykker — 6–8 stk · torsdag sen morgenmad · ca. 25 kr.
 Bao boller — 6–8 stk · lør · ca. 35 kr.
 Grønne bønner — 1 pose (600–700 g, grønt-boost til tir/ons/fre + sandwich-tilbehør) · tir, ons, fre · ca. 20 kr.
 
 REMA 1000 — PÅ VEJEN TIL/FRA ARBEJDE (CAROS SMØR-ØNSKE 🏷)
 🏷 Lurpak smør eller smørbar (REMA, uge 52-tilbud) — 2 × 200 g · hele ugen + vaflerne · 7 kr./stk = 14 kr. — Caros ønske; vil I hellere laktosefri, findes Arla laktosefri smør i REMA (ca. 29 kr.). NB: 365 har Coop smør 4,95 kr./200 g i samme stop som Kvickly — men REMA-ønsket er respekteret
 🏷 Skrabeæg M/L (REMA, til 23/12) — 10 stk (2 i kødbollefarsen, 3 i vaflerne, resten til morgen) · tir, lør · 15 kr.
-🏷 Schulstad Det Gode brød (REMA, uge 52-tilbud) — 1 stk · sandwich-brød fredag + ristet brød torsdag · 8 kr.
+🏷 Schulstad Det Gode brød (REMA, uge 52-tilbud) — 1 stk · sandwich-brød fredag · 8 kr.
 
-Samlet ca.-beløb: ca. 545 kr. (Kvickly + 365: ca. 508 kr. · REMA-stoppet: ca. 37 kr. — REMA-linjerne er reelle tilbudspriser. Lasagne-varerne for ca. 100 kr. er UDgået — de købes næste uge, hvor lasagnen er første kandidat. Er bouillon og havregryn hjemme, ryger ca. 35 kr. Kyllingen til fredagens butter chicken kommer fra fryseren 🧊 og koster intet; Rose-pakken giver ca. 500 g+ ekstra kylling til fryseren.) (estimater ±15–20 %; 🏷-linjerne er reelle scannede tilbudspriser)
+Samlet ca.-beløb: ca. 585 kr. (Kvickly + 365: ca. 548 kr. · REMA-stoppet: ca. 37 kr. — REMA-linjerne er reelle tilbudspriser. Lasagne-varerne for ca. 100 kr. er UDgået — de købes næste uge, hvor lasagnen er første kandidat. Er bouillon, havregryn, vaniljesukker og bagepulver hjemme, ryger ca. 55 kr. Kyllingen til fredagens butter chicken kommer fra fryseren 🧊 og koster intet; Rose-pakken giver ca. 500 g+ ekstra kylling til fryseren.) (estimater ±15–20 %; 🏷-linjerne er reelle scannede tilbudspriser)
 
 ---
 Opdateres automatisk hver lørdag kl. 03 (og ved ændringer). Tip i Apple Notes: marker linjerne og tryk på checkliste-knappen — så bliver alle varer klikbare afkrydsninger.
