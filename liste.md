@@ -12,7 +12,7 @@ Lør 02/01: Teriyaki-kylling m. wokgrønt og ris 🧊
 
 
 REMA 1000 (JERES PLANLAGTE STOP — BURGERBØLLER + FESTBRUS)
-🏷 REMA burgerboller el. hotdogbrød — 2 pk à 240–430 g · søn, tir · 9 kr./pk = 18 kr. — ugens billigste bøller
+🏷 REMA burgerboller el. hotdogbrød — 2–3 pk à 240–430 g · søn, tir, tor · 9 kr./pk = 18–27 kr. — ugens billigste bøller
 🏷 Breezer, Smirnoff Ice, Somersby el. Shaker (REMA, til 31/12) — 6–12 stk til nytårsfesten 🎆 · tor · 5 kr./stk + pant (fx 6 stk = 30 kr.)
 
 NETTO (JERES PLANLAGTE STOP)
