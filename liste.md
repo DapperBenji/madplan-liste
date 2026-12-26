@@ -1,63 +1,49 @@
-# 🛒 Madplan 20/12–26/12
+# 🛒 Madplan 27/12–02/01
 
-Søn 20/12: ✅ Passereret — spist rester fra fødselsdagsbuffetten 🎂
-Man 21/12: Rester: buffetrester fra fødselsdagsbuffetten 🏸, køkkenet holder fri
-Tir 22/12: Indiske kødboller m. ris og stegte grønne bønner m. hvidløg 🧊
-Ons 23/12: Rester: indiske kødboller m. ris ⚽
-Tor 24/12: 🎄 Juleaften — I spiser ude hver for sig
-Fre 25/12: Butter chicken fra fryseren 🧊 m. ris og stegte grønne bønner
-Lør 26/12: Bao boller m. sticky kylling og hoisin 🆕 — bao'erne er endelig her (udskudt siden uge 51): dampede boller, glaséret kylling, sprødt grønt, chilimayo og hoisin — byg ved bordet
+Søn 27/12: Burger-aften m. frostbøffer 🧊 — m. ovnbagte kartoffelbåde
+Man 28/12: Rester: tarteletter + stegte grønne bønner m. hvidløg 🏸, køkkenet holder (næsten) fri
+Tir 29/12: Lasagne på pasta-kødsovs 🆕
+Ons 30/12: Butter chicken fra fryseren 🧊 (2 portioner — de blev ikke spist i juleugen) m. ris og stegte grønne bønner ⚽, 10 minutter
+Tor 31/12: 🎆 Nytårsaften — I spiser ude (mad udenfra til festen; intet planlagt derhjemme)
+Fre 01/01: 🥂 1. nytårsdag — take-away (intet planlagt derhjemme; køkkenet holder fri)
+Lør 02/01: Rester: indiske kødboller fra fryseren (2 portioner) m. ris og stegte grønne bønner
 
-🏷 **Basisvarer-tjek** (købes ikke — tjek at der er hjemme): ris, soya, sriracha, msg, garam masala, karry, spidskommen, salt & peber, olivenolie, mel, sukker, syltetøj, honning, sesamolie, sesamfrø, æbleeddike (tjek
+🏷 **Basisvarer-tjek** (købes ikke — tjek at der er hjemme): ris, pasta, mel, smør, tomatpuré, hønsebouillonterninger, parmesan, mayo/ketchup, chilisovs/sriracha, syltede agurker, salt & peber, muskat, oregano/basilikum, æbleeddike, brød (til weekendens ristede brød
 
+
+NETTO (JERES PLANLAGTE STOP)
+🏷 Salling Princip brioche burgerboller — 1 pk à 200–250 g (4–6 boller) · søn · 22 kr.
+🏷 Dava danske frilandsæg — 8 stk · lør + buffer · 22 kr.
 
 KVICKLY VESTBYEN (+ 365 — SAMME STOP)
 
 FRUGT & GRØNT
-Løg — 1,5 kg · tir · ca. 15 kr.
-Hvidløg — 2 frugter · tir, lør · ca. 10 kr.
-Frisk persille — 1 bundt · tir · ca. 15 kr.
-Hjertesalat el. isberg — 1 stk · fre · ca. 12 kr.
-Tomater — 2–3 store el. 250 g cherry · fre · ca. 15 kr.
-Rødløg — 1–2 stk · fre · ca. 8 kr.
-Gulerødder — 1 pose · lør · ca. 10 kr.
-Agurk — 1 stk · fre, lør · ca. 10 kr.
-Forårsløg — 1 bundt · lør · ca. 15 kr.
-Frisk koriander — 1 bundt · lør · ca. 15 kr.
-Rød chili — 1–2 stk · lør · ca. 10 kr.
-Lime — 1 stk · lør · ca. 8 kr.
+🏷 Coop brune champignoner (365) — 250 g · tir · 15 kr.
+🏷 Coop cherrytomater på stilk (365) — 500 g · søn + frokost-topping · 20 kr.
+🏷 Mini romainesalat (365, 2 stk) — 1 pose · søn · 12 kr.
+🏷 Irma små vildmosekartofler — 650 g · søn · 16 kr.
+Agurk — 1 stk · søn · ca. 10 kr.
+Rødløg — 1–2 stk · søn · ca. 8 kr.
+
+OST
+🏷 Coop mini mozzarella (365) — 2 × 125 g · tir · 20 kr.
+Cheddar i skiver — 4 skiver · søn · ca. 20 kr.
 
 TØRVARER & KONSERVES
-Kokosmælk — 4 × 400 g · tir · ca. 32 kr.
-Tomatpuré — 1 tube · tir · ca. 10 kr.
-Hoisinsauce — 1 flaske · lør · ca. 25 kr.
-🏷 Graasten mayonnaise (365, til 24/12) — 1 glas 375 g · fre, lør · 10 kr.
-Hønsebouillonterninger — 1 æske (6+ stk skal bruges) · tir · ca. 25 kr. — tjek om der er hjemme
-Havregryn — 2 dl skal bruges · tir · ca. 10 kr. — tjek om der er hjemme
-Vaniljesukker — 1 pose · lør · ca. 10 kr. — tjek om der er hjemme
-Bagepulver — 1 lille · lør · ca. 10 kr. — tjek om der er hjemme
+Hakke­de tomater — 4 dåser · tir · ca. 20 kr.
+Lasagneplader — 9–12 stk · tir · ca. 20 kr.
 
 KØD
-🏷 Rose kyllingebrystfilet (Kvickly/365, til 24/12) — 1000–2000 g (250 g bao, 2 fileter sandwich, resten → fryseren 🧊) · fre, lør · 75 kr.
-Hakket kylling — 1 kg · tir · ca. 90 kr.
-🏷 Tulip bacon i skiver (365, til 24/12) — 300 g (6–8 skiver til sandwichen; resten til morgen/eggs) · fre · 20 kr.
 
 MEJERI & ÆG
-🏷 Arla24 sødmælk — 1 l (5 dl til vaflerne) · lør · 8,95 kr. _(lactosefri alternativ: Arla laktosefri letmælk, ca. 12 kr.)_
+Laktosefri letmælk — 1 l (bechamel, 6 dl) · tir · ca. 12 kr.
 
 BAGERI
 
 FROST
-Rundstykker — 6–8 stk · torsdag sen morgenmad · ca. 25 kr.
-Bao boller — 6–8 stk · lør · ca. 35 kr.
-Grønne bønner — 1 pose (600–700 g, grønt-boost til tir/ons/fre + sandwich-tilbehør) · tir, ons, fre · ca. 20 kr.
+Grønne bønner — 1 pose (600–700 g) · man, ons, lør · ca. 20 kr. — tjek om posen fra juleugen rækker
 
-REMA 1000 — PÅ VEJEN TIL/FRA ARBEJDE (CAROS SMØR-ØNSKE 🏷)
-🏷 Lurpak smør eller smørbar (REMA, uge 52-tilbud) — 2 × 200 g · hele ugen + vaflerne · 7 kr./stk = 14 kr. — Caros ønske; vil I hellere laktosefri, findes Arla laktosefri smør i REMA (ca. 29 kr.). NB: 365 har Coop smør 4,95 kr./200 g i samme stop som Kvickly — men REMA-ønsket er respekteret
-🏷 Skrabeæg M/L (REMA, til 23/12) — 10 stk (2 i kødbollefarsen, 3 i vaflerne, resten til morgen) · tir, lør · 15 kr.
-🏷 Schulstad Det Gode brød (REMA, uge 52-tilbud) — 1 stk · sandwich-brød fredag · 8 kr.
-
-Samlet ca.-beløb: ca. 585 kr. (Kvickly + 365: ca. 548 kr. · REMA-stoppet: ca. 37 kr. — REMA-linjerne er reelle tilbudspriser. Lasagne-varerne for ca. 100 kr. er UDgået — de købes næste uge, hvor lasagnen er første kandidat. Er bouillon, havregryn, vaniljesukker og bagepulver hjemme, ryger ca. 55 kr. Kyllingen til fredagens butter chicken kommer fra fryseren 🧊 og koster intet; Rose-pakken giver ca. 500 g+ ekstra kylling til fryseren.) (estimater ±15–20 %; 🏷-linjerne er reelle scannede tilbudspriser)
+Samlet ca.-beløb: ca. 185 kr. (Netto-stoppet: 44 kr. — reelle tilbudspriser · Kvickly + 365: ca. 141 kr., hvoraf 6 linjer er reelle tilbudspriser). Er tomatpuré, bouillon, parmesan og bønnerne fra juleugen hjemme, ryger yderligere ca. 20 kr. (estimater ±15–20 %; 🏷-linjerne er reelle scannede tilbudspriser)
 
 ---
 Opdateres automatisk hver lørdag kl. 03 (og ved ændringer). Tip i Apple Notes: marker linjerne og tryk på checkliste-knappen — så bliver alle varer klikbare afkrydsninger.
