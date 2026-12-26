@@ -11,8 +11,11 @@ Lør 02/01: Teriyaki-kylling m. wokgrønt og ris 🧊
 🏷 **Basisvarer-tjek** (købes ikke — tjek at der er hjemme): ris, pasta, mel, smør, tomatpuré, hønsebouillonterninger, parmesan, mayo/ketchup, chilisovs/sriracha, syltede agurker, soya, honning, ingefær, sesamfrø, majsmel, salt & peber, muskat, oregano/basilikum, æbleeddike, brød (til weekendens ristede brød
 
 
+REMA 1000 (JERES PLANLAGTE STOP — BURGERBØLLER + FESTBRUS)
+🏷 REMA burgerboller el. hotdogbrød — 2 pk à 240–430 g · søn, tir · 9 kr./pk = 18 kr. — ugens billigste bøller
+🏷 Breezer, Smirnoff Ice, Somersby el. Shaker (REMA, til 31/12) — 6–12 stk til nytårsfesten 🎆 · tor · 5 kr./stk + pant (fx 6 stk = 30 kr.)
+
 NETTO (JERES PLANLAGTE STOP)
-🏷 Salling Princip brioche burgerboller — 1–2 pk (4–8 boller: burger-aften + tirsdags-frokost-bøller) · søn, tir · 22 kr./pk
 🏷 Dava danske frilandsæg — 8 stk · lør + buffer · 22 kr.
 
 KVICKLY VESTBYEN (+ 365 — SAMME STOP)
@@ -47,7 +50,7 @@ BAGERI
 FROST
 Grønne bønner — 1 pose (600–700 g) · man, ons, lør · ca. 20 kr. — tjek om posen fra juleugen rækker
 
-Samlet ca.-beløb: ca. 240 kr. (Netto-stoppet: ca. 44–66 kr. · Kvickly + 365: ca. 200 kr., hvoraf 6 linjer er reelle tilbudspriser) — teriyaki-wokgrøntet (ca. 75 kr.) kom oveni, da kødbolle-resterne var opbrugt. Er tomatpuré, bouillon, parmesan og bønnerne fra juleugen hjemme, ryger yderligere ca. 20 kr. (estimater ±15–20 %; 🏷-linjerne er reelle scannede tilbudspriser)
+Samlet ca.-beløb: ca. 265 kr. (REMA-stoppet: ca. 48 kr. — burgerbøller 2 × 9 kr. + 6 Breezers — Netto-stoppet: ca. 22 kr. · Kvickly + 365: ca. 200 kr., hvoraf 6 linjer er reelle tilbudspriser; pant til Breezers kommer oveni) — teriyaki-wokgrøntet (ca. 75 kr.) kom oveni, da kødbolle-resterne var opbrugt. Er tomatpuré, bouillon, parmesan og bønnerne fra juleugen hjemme, ryger yderligere ca. 20 kr. (estimater ±15–20 %; 🏷-linjerne er reelle scannede tilbudspriser)
 
 ---
 Opdateres automatisk hver lørdag kl. 03 (og ved ændringer). Tip i Apple Notes: marker linjerne og tryk på checkliste-knappen — så bliver alle varer klikbare afkrydsninger.
