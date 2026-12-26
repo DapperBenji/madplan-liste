@@ -6,13 +6,13 @@ Tir 29/12: Lasagne på pasta-kødsovs 🆕
 Ons 30/12: Butter chicken fra fryseren 🧊 (2 portioner — de blev ikke spist i juleugen) m. ris og stegte grønne bønner ⚽, 10 minutter
 Tor 31/12: 🎆 Nytårsaften — I spiser ude (mad udenfra til festen; intet planlagt derhjemme)
 Fre 01/01: 🥂 1. nytårsdag — take-away (intet planlagt derhjemme; køkkenet holder fri)
-Lør 02/01: Rester: indiske kødboller fra fryseren (2 portioner) m. ris og stegte grønne bønner
+Lør 02/01: Teriyaki-kylling m. wokgrønt og ris 🧊
 
-🏷 **Basisvarer-tjek** (købes ikke — tjek at der er hjemme): ris, pasta, mel, smør, tomatpuré, hønsebouillonterninger, parmesan, mayo/ketchup, chilisovs/sriracha, syltede agurker, salt & peber, muskat, oregano/basilikum, æbleeddike, brød (til weekendens ristede brød
+🏷 **Basisvarer-tjek** (købes ikke — tjek at der er hjemme): ris, pasta, mel, smør, tomatpuré, hønsebouillonterninger, parmesan, mayo/ketchup, chilisovs/sriracha, syltede agurker, soya, honning, ingefær, sesamfrø, majsmel, salt & peber, muskat, oregano/basilikum, æbleeddike, brød (til weekendens ristede brød
 
 
 NETTO (JERES PLANLAGTE STOP)
-🏷 Salling Princip brioche burgerboller — 1 pk à 200–250 g (4–6 boller) · søn · 22 kr.
+🏷 Salling Princip brioche burgerboller — 1–2 pk (4–8 boller: burger-aften + tirsdags-frokost-bøller) · søn, tir · 22 kr./pk
 🏷 Dava danske frilandsæg — 8 stk · lør + buffer · 22 kr.
 
 KVICKLY VESTBYEN (+ 365 — SAMME STOP)
@@ -24,6 +24,10 @@ FRUGT & GRØNT
 🏷 Irma små vildmosekartofler — 650 g · søn · 16 kr.
 Agurk — 1 stk · søn · ca. 10 kr.
 Rødløg — 1–2 stk · søn · ca. 8 kr.
+Broccoli — 2 stk · lør · ca. 25 kr.
+Rød peber — 2 stk · lør · ca. 20 kr.
+Squash — 2 stk · lør · ca. 15 kr.
+Forårsløg — 1 bundt · lør · ca. 15 kr.
 
 OST
 🏷 Coop mini mozzarella (365) — 2 × 125 g · tir · 20 kr.
@@ -43,7 +47,7 @@ BAGERI
 FROST
 Grønne bønner — 1 pose (600–700 g) · man, ons, lør · ca. 20 kr. — tjek om posen fra juleugen rækker
 
-Samlet ca.-beløb: ca. 185 kr. (Netto-stoppet: 44 kr. — reelle tilbudspriser · Kvickly + 365: ca. 141 kr., hvoraf 6 linjer er reelle tilbudspriser). Er tomatpuré, bouillon, parmesan og bønnerne fra juleugen hjemme, ryger yderligere ca. 20 kr. (estimater ±15–20 %; 🏷-linjerne er reelle scannede tilbudspriser)
+Samlet ca.-beløb: ca. 240 kr. (Netto-stoppet: ca. 44–66 kr. · Kvickly + 365: ca. 200 kr., hvoraf 6 linjer er reelle tilbudspriser) — teriyaki-wokgrøntet (ca. 75 kr.) kom oveni, da kødbolle-resterne var opbrugt. Er tomatpuré, bouillon, parmesan og bønnerne fra juleugen hjemme, ryger yderligere ca. 20 kr. (estimater ±15–20 %; 🏷-linjerne er reelle scannede tilbudspriser)
 
 ---
 Opdateres automatisk hver lørdag kl. 03 (og ved ændringer). Tip i Apple Notes: marker linjerne og tryk på checkliste-knappen — så bliver alle varer klikbare afkrydsninger.
